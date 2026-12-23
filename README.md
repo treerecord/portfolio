@@ -3,6 +3,8 @@
 Desktop & Android · Backend · Full-stack 개발자 포트폴리오 웹사이트입니다.  
 React, TypeScript, Tailwind CSS 기반의 정적 싱글 페이지 애플리케이션(SPA)으로 구성했습니다.
 
+- **포트폴리오 주소**: https://treerecord.github.io/portfolio/
+
 ## Overview
 
 - **About & Core Strengths**: 시스템·애플리케이션, 백엔드·DB, 웹 풀스택, 보안·암호학 4대 핵심 역량 소개
